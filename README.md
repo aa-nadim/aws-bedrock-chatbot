@@ -55,7 +55,7 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 2. **Verify Available Models**:
 ```bash
    aws bedrock list-foundation-models --region us-east-1 \
-     --query "modelSummaries[?byolSupported==\`false\`].modelId"# Bedrock Chatbot
+     --query "modelSummaries[?byolSupported==\`false\`].modelId"
 ```
 
 3. **Create access keys and save credentials:**
@@ -66,8 +66,8 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 
 1. **Clone Repository:**:
 ```bash
-    git clone https://github.com/yourusername/bedrock-chatbot.git
-    cd bedrock-chatbot
+    git clone https://github.com/aa-nadim/aws-bedrock-chatbot.git
+    cd aws-bedrock-chatbot
 ```
 
 2. **Set AWS credentials (replace with your actual keys) in `bedrock-chatbot.py`**
